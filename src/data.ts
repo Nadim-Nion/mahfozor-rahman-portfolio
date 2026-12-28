@@ -62,3 +62,21 @@ export const skills = [
   "ELISA",
   "Laboratory equipment handling",
 ];
+
+export const educationData = [
+  {
+    id: 1,
+    period: "Started September 2022",
+    institution: "North South University",
+    degree: "BSc in Biochemistry and Biotechnology",
+    description:
+      "My coursework includes molecular genetics, plant biochemistry, immunology, bioinformatics and pharmaceutical biotechnology.",
+  },
+  {
+    id: 2,
+    period: "2019–2021",
+    institution: "Gazipur Cantonment College",
+    degree: "Higher Secondary Certificate",
+    description: "Science · GPA 5.00",
+  },
+] as const;
