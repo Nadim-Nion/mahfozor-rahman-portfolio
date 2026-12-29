@@ -7,7 +7,7 @@ import {
   ZoomOut,
   Download,
 } from "lucide-react";
-import type { FigureViewerProps as Props } from "../thesisData";
+import type { FigureViewerProps as Props } from "../data";
 const FigureViewer = ({ items, index, show }: Props) => {
   const ref = useRef<HTMLDialogElement>(null);
   const [zoom, setZoom] = useState(false);
