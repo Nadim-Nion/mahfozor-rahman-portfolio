@@ -7,6 +7,7 @@ import { Experience } from "./components/Experience";
 import { Education } from "./components/Education";
 import { Skills } from "./components/Skills";
 import { Contact } from "./components/Contact";
+import { PosterPresentation } from "./components/PosterPresentation";
 const Viewer = lazy(() => import("./components/Viewer"));
 const App = () => {
   const [doc, open] = useState<Resource>();
@@ -20,6 +21,7 @@ const App = () => {
         <Hero open={open} />
         <div className="wrap">
           <Research open={open} />
+          <PosterPresentation open={open} />
           <Experience />
           <Education />
           <Skills />
